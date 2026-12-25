@@ -1,0 +1,189 @@
+:root {
+  --surface: white;
+  --card: #fff;
+  --paper: #f7f8fb;
+}
+#appearance {
+  min-width: 34px;
+  min-height: 36px;
+  border-radius: 50%;
+  padding: 7px;
+}
+.section3 {
+  margin: 20px 0;
+}
+.section3 > summary {
+  font-size: 1rem;
+}
+.section3[open] > summary {
+  margin-bottom: 12px;
+}
+.badge3 {
+  font-size: 0.9rem;
+  font-weight: 650;
+  color: var(--accent);
+  border-radius: 8px;
+  background: var(--soft);
+  padding: 5px 10px;
+}
+.meter3 {
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  background: var(--edge);
+  height: 12px;
+}
+.break3 {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+dialog {
+  color: var(--ink);
+}
+@media (max-width: 590px) {
+  #nav {
+    justify-content: end;
+    gap: 3px;
+  }
+  #nav > a {
+    font-size: 0.82rem;
+  }
+  #appearance {
+    min-width: 30px;
+  }
+  header > div {
+    padding-inline: 11px;
+  }
+  header .brand {
+    font-size: 1.08rem;
+  }
+  header .brand .mark {
+    width: 30px;
+    height: 30px;
+  }
+  main {
+    padding-top: 20px;
+  }
+}
+@media screen {
+  html.night {
+    color-scheme: dark;
+    --surface: #17202c;
+    --card: #1b2735;
+    --paper: #0f1721;
+  }
+  .night body {
+    --ink: #f0f5fc;
+    --dim: #b3c2d5;
+    --edge: #334258;
+    --faint: #202e3d;
+    --soft: color-mix(in srgb, var(--brand) 30%, #142333) !important;
+    --accent: color-mix(in srgb, var(--brand) 38%, #fff) !important;
+    color: var(--ink);
+    background: var(--paper);
+  }
+  .night header,
+  .night .panel,
+  .night dialog,
+  .night .stat,
+  .night article.active,
+  .night .active .device,
+  .night .device {
+    color: var(--ink);
+    background: var(--surface);
+    border-color: var(--edge);
+  }
+  .night .stat.picked,
+  .night article.active {
+    border-color: var(--accent);
+  }
+  .night :is(label, th, .stat > .row, .eyebrow) {
+    color: var(--dim);
+  }
+  .night :is(input, select, textarea) {
+    background-color: var(--paper);
+    color: var(--ink);
+    border-color: #506079;
+  }
+  .night select {
+    background-image: none;
+    appearance: auto;
+    padding-right: 10px;
+  }
+  .night
+    button:not(
+      .outline,
+      .soft,
+      .quiet,
+      .danger,
+      .selected,
+      .cover,
+      .stat,
+      .switch,
+      .bar
+    ),
+  .night .btn:not(.outline, .quiet, .soft, .danger),
+  .night .mark {
+    background: var(--brand);
+    color: white;
+  }
+  .night .outline {
+    background: var(--card);
+    color: var(--ink);
+    border-color: #4d617b;
+  }
+  .night .quiet:hover,
+  .night pre,
+  .night .tint,
+  .night .toolstrip,
+  .night .statbox {
+    background: var(--faint);
+  }
+  .night .scenes {
+    background: #123e3a;
+  }
+  .night .scenes .soft {
+    color: #fff;
+  }
+  .night .danger,
+  .night .attention {
+    background: #502a38;
+    color: #ffcada;
+  }
+  .night .tag.Positive {
+    color: #aff3d4;
+    background: #104738;
+  }
+  .night .tag.Negative {
+    color: #ffc4c8;
+    background: #592833;
+  }
+  .night .tag.Neutral {
+    color: #d6deeb;
+    background: #283b58;
+  }
+  .night .feedback {
+    color: #ffb1bd;
+  }
+  .night .plot {
+    background: none;
+    border-color: var(--edge);
+  }
+  .night .drop {
+    background: #172a26;
+  }
+  .night .cover,
+  .night .cover small {
+    color: white;
+  }
+  .night .bar i {
+    background: var(--accent);
+  }
+  .night #notice {
+    background: #edf4fd;
+    color: #112234;
+  }
+  .night .switch[aria-pressed='true'] {
+    background: #288762;
+  }
+}

@@ -1,0 +1,51 @@
+textarea {
+  font:
+    14px/1.55 ui-monospace,
+    Consolas,
+    monospace;
+}
+.attention {
+  color: #874114;
+  background: #fff0d9;
+}
+#output .list small {
+  display: block;
+  margin: 4px 0 7px;
+}
+#output .list p {
+  font-size: 15px;
+}
+#output .list > div {
+  padding: 18px 0;
+}
+
+#tasks .line {
+  padding-block: 12px;
+}
+#diff .line {
+  margin-top: 12px;
+}
+#diff {
+  overflow-wrap: anywhere;
+}
+
+#planRows {
+  max-height: 390px;
+}
+.task {
+  display: grid;
+  grid-template-columns: 1.5fr repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  align-items: center;
+}
+.task > * {
+  min-width: 0;
+}
+@media (max-width: 890px) {
+  .task {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .task > div:first-child {
+    grid-column: 1/-1;
+  }
+}
